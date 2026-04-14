@@ -1,0 +1,25 @@
+==================================================
+         CONTRATO DE ALQUILER - JAVADRIVE
+==================================================
+ID RESERVA: R1
+FECHA EMISIÓN: 2026-04-10
+--------------------------------------------------
+DATOS DEL CLIENTE:
+Nombre: Paco
+DNI: 11223344A
+Teléfono: 123456789
+--------------------------------------------------
+DATOS DEL VEHÍCULO:
+Marca y Modelo: Renault clio
+Matrícula: 9999ZZZ
+Detalles: Coche Familiar, Plazas: 5
+--------------------------------------------------
+PERIODO DE ALQUILER:
+Fecha de recogida: 2026-04-02
+Fecha de devolución: 2026-04-20
+Total días: 18
+--------------------------------------------------
+ESTADO: Confirmado y Pendiente de pago
+Firma del cliente:          Firma JavaDrive:
+____________________        ____________________
+==================================================
